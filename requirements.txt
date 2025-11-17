@@ -1,0 +1,8 @@
+streamlit
+yt-dlp
+sentence-transformers
+numpy
+scikit-learn
+pandas
+matplotlib
+groq
